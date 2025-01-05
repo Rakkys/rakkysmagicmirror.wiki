@@ -6,6 +6,8 @@ This mod adds two items, the Magic Mirror and the Ice Mirror, both do the exact 
 
 The gamerules below change how they work but with the base settings you have to hold right click down for a second before it automatically teleports you home. After teleporting it is put on a cooldown.
 
+![MagicMirrorShowcase1-ezgif com-optimize](https://github.com/user-attachments/assets/4fffbd32-de75-4353-864e-4c98c069238a)
+
 # Gamerules
 #### rakkys-instantMagicMirror 
 - Determines if you have to charge the magic mirror a second before using it
